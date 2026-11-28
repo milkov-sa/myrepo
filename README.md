@@ -1,6 +1,6 @@
 # myrepo
 Мой репозиторий
-
+```json
     "client-classes": [
       {
         "name": "WDS-UEFI-64",
@@ -95,3 +95,4 @@
         "test": "not (pkt4.giaddr == 10.10.11.1 or pkt4.giaddr == 10.10.11.9) and substring(option[60].hex,0,20) == 'PXEClient:Arch:00000'"
       }
     ],
+```
